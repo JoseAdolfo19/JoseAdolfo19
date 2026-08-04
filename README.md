@@ -1,47 +1,85 @@
 <h1 align="center">Hola 👋, soy José Adolfo Iberico Suña</h1>
-<h3 align="center">💻 Desarrollador Full Stack | Estudiante de Ingeniería de Software | Apasionado por crear soluciones tecnológicas</h3>
+
+<h3 align="center">
+Desarrollador Full Stack • Estudiante de Ingeniería de Software • Perú 🇵🇪
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JoseAdolfo19&label=Visitas&color=0e75b6&style=flat" alt="JoseAdolfo19" />
+Construyendo aplicaciones web, móviles y soluciones de software orientadas a resolver problemas reales.
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=JoseAdolfo19&label=Visitas&color=0e75b6&style=flat" />
 </p>
 
 ---
 
-## 🚀 Sobre mí
+# 💫 Sobre mí
 
-- 🎓 Estudiante de **Ingeniería de Software**.
-- 💻 Desarrollador Full Stack enfocado en aplicaciones web y móviles.
-- 🌱 Actualmente aprendiendo **Arquitectura de Software, Laravel, React y Kotlin**.
-- 🔭 Interesado en el desarrollo de sistemas empresariales, educativos y móviles.
-- ⚡ Me gusta construir proyectos que resuelvan problemas reales.
-- 📍 Perú 🇵🇪
+```java
+public class JoseAdolfo {
+
+    String ubicacion = "Cusco, Perú";
+    String carrera = "Ingeniería de Software";
+
+    String[] especialidades = {
+        "Desarrollo Web",
+        "Desarrollo Android",
+        "Backend",
+        "Bases de Datos"
+    };
+
+    String[] tecnologias = {
+        "Laravel",
+        "React",
+        "Kotlin",
+        "PHP",
+        "MySQL"
+    };
+
+}
+```
+
+- 🎓 Estudiante de Ingeniería de Software.
+- 💻 Desarrollo aplicaciones web y móviles.
+- 🚀 Interesado en Arquitectura de Software.
+- 📚 Siempre aprendiendo nuevas tecnologías.
+- 🎯 Objetivo: desarrollar software escalable y de calidad.
 
 ---
 
-## 🛠 Tecnologías y Herramientas
+# 🚀 Stack Tecnológico
 
 ### Lenguajes
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,java,kotlin,js,ts,html,css,mysql" />
+
+<img src="https://skillicons.dev/icons?i=php,java,kotlin,js,ts,html,css,mysql"/>
+
 </p>
 
 ### Frameworks
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,bootstrap,tailwind" />
+
+<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,bootstrap,tailwind"/>
+
 </p>
 
 ### Bases de Datos
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite"/>
+
 </p>
 
 ### Herramientas
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,npm" />
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,npm"/>
+
 </p>
 
 ---
@@ -50,9 +88,9 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JoseAdolfo19&show_icons=true&theme=tokyonight&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JoseAdolfo19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAdolfo19&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAdolfo19&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -62,7 +100,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JoseAdolfo19&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=JoseAdolfo19&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -72,7 +110,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseAdolfo19&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseAdolfo19&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
@@ -82,50 +120,55 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=JoseAdolfo19&theme=tokyonight&margin-w=10&margin-h=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=JoseAdolfo19&theme=tokyonight&no-frame=true&margin-w=15"/>
 
 </p>
 
 ---
 
-# 🚀 Proyectos Destacados
+# 📌 Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| 🍔 Restaurante | Sistema de gestión para restaurante | PHP, MySQL |
-| 🚗 Control Vehicular | Administración y control de vehículos | PHP |
-| 📺 MyTube | Aplicación multimedia para Android | Kotlin |
-| 💧 JASS | Sistema de gestión de cobros | Laravel |
-| 📚 SIPED | Sistema Inteligente de Planificación Educativa Docente | React, TypeScript |
-| 📖 Plataforma Matemática | Plataforma interactiva para aprendizaje | Laravel, React |
+| 📚 Plataforma Matemática | Plataforma interactiva para aprendizaje | Laravel + React |
+| 📅 SIPED | Sistema Inteligente de Planificación Educativa | React + TypeScript |
+| 💧 JASS | Sistema de gestión administrativa | Laravel |
+| 🍔 Restaurante | Sistema de ventas para restaurante | PHP |
+| 🚗 Control Vehicular | Gestión y control vehicular | PHP |
+| 📱 MyTube | Aplicación Android | Kotlin |
 
 ---
 
-# 📌 Actualmente
+# 📖 Actualmente aprendiendo
 
-```txt
-💻 Desarrollando aplicaciones web
-📱 Aprendiendo desarrollo móvil con Kotlin
-⚙️ Mejorando conocimientos en Arquitectura de Software
-🚀 Explorando nuevas tecnologías
-```
+- Arquitectura de Software
+- Clean Architecture
+- Docker
+- Spring Boot
+- React
+- Kotlin
+- Laravel 12
 
 ---
 
-# 🌐 Conecta conmigo
+# 📫 Contacto
 
-<p>
+<p align="left">
+
+<a href="mailto:TU_CORREO">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 <a href="https://github.com/JoseAdolfo19">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/TU_LINKEDIN">
+<a href="TU_LINKEDIN">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:TU_CORREO">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
+<a href="TU_PORTAFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"/>
 </a>
 
 </p>
@@ -134,6 +177,8 @@
 
 <div align="center">
 
-### 💡 *"El software es una herramienta para resolver problemas, no solo para escribir código."*
+### 💻 "Primero resolver el problema, después escribir el código."
+
+⭐ Gracias por visitar mi perfil.
 
 </div>
