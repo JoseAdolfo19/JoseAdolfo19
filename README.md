@@ -20,12 +20,13 @@ Construyendo aplicaciones web, móviles y soluciones de software orientadas a re
 public class JoseAdolfo {
 
     String ubicacion = "Cusco, Perú";
-    String carrera = "Ingeniería de Software";
+    String carrera = "Desarrollo de Sistemas de Información";
 
     String[] especialidades = {
         "Desarrollo Web",
         "Desarrollo Android",
         "Backend",
+        "Frontend"
         "Bases de Datos"
     };
 
