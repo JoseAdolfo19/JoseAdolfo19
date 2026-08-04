@@ -1,61 +1,72 @@
-<h1 align="center">Hola 👋, soy José Adolfo Iberico Suña</h1>
+<!-- ======================= HEADER ======================= -->
+
+<h1 align="center">
+Hola 👋, soy José Adolfo Iberico Suña
+</h1>
 
 <h3 align="center">
-Desarrollador Full Stack • Estudiante de Ingeniería de Software • Perú 🇵🇪
+💻 Full Stack Developer • Software Engineering Student • Perú 🇵🇪
 </h3>
 
 <p align="center">
-Construyendo aplicaciones web, móviles y soluciones de software orientadas a resolver problemas reales.
+Construyendo soluciones web, móviles y de escritorio con tecnologías modernas.
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=JoseAdolfo19&label=Visitas&color=0e75b6&style=flat" />
+
+<img src="https://komarev.com/ghpvc/?username=JoseAdolfo19&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
 </p>
 
 ---
 
-# 💫 Sobre mí
+# 👨‍💻 Sobre mí
 
 ```java
 public class JoseAdolfo {
 
-    String ubicacion = "Cusco, Perú";
-    String carrera = "Desarrollo de Sistemas de Información";
+    String country = "Perú";
+    String role = "Full Stack Developer";
 
-    String[] especialidades = {
-        "Desarrollo Web",
-        "Desarrollo Android",
-        "Backend",
-        "Frontend"
-        "Bases de Datos"
-    };
-
-    String[] tecnologias = {
+    String[] backend = {
         "Laravel",
-        "React",
-        "Kotlin",
         "PHP",
         "MySQL"
+    };
+
+    String[] frontend = {
+        "React",
+        "TypeScript",
+        "JavaScript"
+    };
+
+    String[] mobile = {
+        "Kotlin",
+        "Android"
     };
 
 }
 ```
 
-- 🎓 Estudiante de Ingeniería de Software.
-- 💻 Desarrollo aplicaciones web y móviles.
-- 🚀 Interesado en Arquitectura de Software.
-- 📚 Siempre aprendiendo nuevas tecnologías.
-- 🎯 Objetivo: desarrollar software escalable y de calidad.
+🎓 Estudiante de Ingeniería de Software
+
+💻 Desarrollador Full Stack
+
+📱 Desarrollo Android con Kotlin
+
+🌐 Desarrollo Web con Laravel y React
+
+📚 Siempre aprendiendo nuevas tecnologías
 
 ---
 
-# 🚀 Stack Tecnológico
+# 🚀 Tecnologías
 
 ### Lenguajes
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=php,java,kotlin,js,ts,html,css,mysql"/>
+<img src="https://skillicons.dev/icons?i=php,java,kotlin,js,ts,html,css"/>
 
 </p>
 
@@ -79,72 +90,82 @@ public class JoseAdolfo {
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,npm"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,docker"/>
 
 </p>
 
 ---
 
-# 📊 Estadísticas
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JoseAdolfo19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JoseAdolfo19&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAdolfo19&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAdolfo19&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🔥 Racha de contribuciones
+# 🔥 Contribution Streak
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=JoseAdolfo19&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=JoseAdolfo19&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 Actividad
+# 📈 Contribution Graph
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseAdolfo19&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseAdolfo19&theme=github-dark&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📌 Proyectos Destacados
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=JoseAdolfo19&theme=darkhub&row=1&column=6&margin-w=15&no-frame=true"/>
+
+</p>
+
+---
+
+# 🚀 Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| 📚 Plataforma Matemática | Plataforma interactiva para aprendizaje | Laravel + React |
-| 📅 SIPED | Sistema Inteligente de Planificación Educativa | React + TypeScript |
+| 📚 Plataforma Matemática | Plataforma interactiva para el aprendizaje | Laravel • React |
+| 🏫 SIPED | Sistema Inteligente de Planificación Educativa | React • TypeScript |
 | 💧 JASS | Sistema de gestión administrativa | Laravel |
-| 🍔 Restaurante | Sistema de ventas para restaurante | PHP |
-| 🚗 Control Vehicular | Gestión y control vehicular | PHP |
+| 🍔 Restaurante | Sistema de restaurante | PHP |
+| 🚗 Control Vehicular | Gestión de vehículos | PHP |
 | 📱 MyTube | Aplicación Android | Kotlin |
 
 ---
 
-# 📖 Actualmente aprendiendo
+# 🌱 Actualmente aprendiendo
 
-- Arquitectura de Software
 - Clean Architecture
 - Docker
-- Spring Boot
+- Arquitectura de Software
+- Laravel 12
 - React
 - Kotlin
-- Laravel 12
+- TypeScript
 
 ---
 
 # 📫 Contacto
 
-<p align="left">
+<p>
 
 <a href="mailto:TU_CORREO">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -154,11 +175,11 @@ public class JoseAdolfo {
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="TU_LINKEDIN">
+<a href="https://www.linkedin.com/in/TU_LINKEDIN">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="TU_PORTAFOLIO">
+<a href="https://TU_PORTAFOLIO.com">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"/>
 </a>
 
@@ -168,7 +189,9 @@ public class JoseAdolfo {
 
 <div align="center">
 
-### 💻 "Primero resolver el problema, después escribir el código."
+## 💭 Frase
+
+*"Code. Learn. Build. Repeat."*
 
 ⭐ Gracias por visitar mi perfil.
 
