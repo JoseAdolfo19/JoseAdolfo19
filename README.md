@@ -5,7 +5,7 @@ Hola 👋, soy José Adolfo Iberico Suña
 </h1>
 
 <h3 align="center">
-💻 Full Stack Developer • Software Engineering Student • Perú 🇵🇪
+💻 Full Stack Developer • Perú 🇵🇪
 </h3>
 
 <p align="center">
@@ -66,7 +66,7 @@ public class JoseAdolfo {
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=php,java,kotlin,js,ts,html,css"/>
+<img src="https://skillicons.dev/icons?i=php,kotlin,js,ts,html,css"/>
 
 </p>
 
