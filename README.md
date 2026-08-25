@@ -11,13 +11,6 @@ Hola 👋, soy José Adolfo Iberico Suña
 <p align="center">
 Construyendo soluciones web, móviles y de escritorio con tecnologías modernas.
 </p>
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=JoseAdolfo19&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
-</p>
-
 ---
 
 # 👨‍💻 Sobre mí
