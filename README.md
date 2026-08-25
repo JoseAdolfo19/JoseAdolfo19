@@ -11,7 +11,6 @@ Hola 👋, soy José Adolfo Iberico Suña
 <p align="center">
 Construyendo soluciones web, móviles y de escritorio con tecnologías modernas.
 </p>
----
 
 # 👨‍💻 Sobre mí
 
